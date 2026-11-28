@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="pulse"></span>TOKEN<span class="thin">RADAR</span></div>
+  <nav class="tabs" id="tabs">
+    <a href="#/board" data-tab="board">Board</a>
+    <a href="#/live" data-tab="live">Live tokens</a>
+    <a href="#/sandbox" data-tab="sandbox">Model sandbox</a>
+    <a href="#/method" data-tab="method">Methodology</a>
+  </nav>
+  <div class="asof" id="asof"></div>
+</header>
+<main id="view"></main>
+<footer>
+  <p>Implied values are this radar's own claim from the sealed snapshot — not a prediction that a token launches, or of what it would trade at. Source: DefiLlama protocols snapshot, see Methodology.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
